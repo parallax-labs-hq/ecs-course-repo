@@ -420,3 +420,10 @@ body.blueprint .hero::before, body.blueprint .unit-hero::before, body.blueprint 
 .ht-img { display: block; width: min(100%, 760px); height: auto; margin-left: -1.2%; filter: drop-shadow(0 10px 30px rgba(0,0,0,.45)); transition: filter .6s; }
 .hero[data-power="off"] .ht-img { filter: grayscale(1) brightness(.6); }
 @media (max-width: 420px) { .top-tools { display: none; } .top-inner { gap: .8rem; } }
+
+/* TEMPORARY gradient trials (remove once a gradient is picked) */
+.grad-trials { padding: 2rem 1.5rem; display: grid; gap: 2rem; background: #08080f; border-bottom: 1px solid var(--line); }
+.grad-trial { display: grid; grid-template-columns: 11rem 1fr 26rem; align-items: center; gap: 1rem; font: 600 .78rem var(--mono); color: #c9c9d6; }
+.grad-trial .bar { height: 3px; border-radius: 2px; }
+.grad-trial .hex { opacity: .7; font-weight: 400; }
+@media (max-width: 800px) { .grad-trial { grid-template-columns: 1fr; gap: .4rem; } }

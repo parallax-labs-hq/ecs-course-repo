@@ -301,3 +301,21 @@
     if (pos === seq.length) { pos = 0; turbo = turbo > 1 ? 1 : 12; sparks($(".wordmark")); }
   });
 })();
+
+// ---------- TEMPORARY gradient trials (parallax 2026-12-17): saturation test ----------
+// Line 1 = current brand stops; line 2 = proposed saturated stops. Remove once one is picked.
+(function () {
+  var top = document.querySelector(".top");
+  if (!top) return;
+  var TRIALS = [
+    ["#22d3ee 0%", "#a78bfa 55%", "#f472d0 100%"],
+    ["#00d4f0 0%", "#9d4dff 55%", "#ff2bd6 100%"]
+  ];
+  var box = document.createElement("div");
+  box.className = "grad-trials";
+  box.innerHTML = TRIALS.map(function (s, i) {
+    var g = "linear-gradient(90deg, " + s.join(", ") + ")";
+    return '<div class="grad-trial"><span class="n">' + (i + 1) + (i === 0 ? " (site now)" : " (saturated)") + '</span><span class="bar" style="background:' + g + '"></span><span class="hex">' + s.join(" &rarr; ") + "</span></div>";
+  }).join("");
+  top.parentNode.insertBefore(box, top.nextSibling);
+})();
