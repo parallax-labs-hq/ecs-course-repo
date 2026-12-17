@@ -395,7 +395,7 @@ for (const u of units) {
         <li><span>Code</span><b>${esc(u.code)}</b></li>
         <li><span>When</span><b>${esc(u.months)}</b></li>
         <li><span>Weeks</span><b>S${esc(String(u.semester))} · ${esc(u.weeks)}</b></li>
-        <li><span>Hours</span><b>~${esc(String(u.hours))}</b></li>
+        <li><span>Class days</span><b>~${(([a, b]) => ((b || a) - a + 1) * 5)(String(u.weeks).split("-").map(Number))}</b></li>
       </ul>
     </div>
   </section>

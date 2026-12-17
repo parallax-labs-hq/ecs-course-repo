@@ -6,7 +6,7 @@ The student-facing home of **Exploring Computer Science**, the grade 8 computer 
 |---|---|
 | **Course** | Exploring Computer Science (ECS), grade 8 elective |
 | **Grade band** | Middle school, grade 8 |
-| **Length** | One school year, two 18-week semesters, about 5 hours a week |
+| **Length** | One school year, two 18-week semesters, about 180 class days |
 | **Approach** | Project-based: six builds, one portfolio that grows all year |
 | **Tools** | Google Sites, CodeHS (HTML, CSS and Python), spreadsheets and slides, Barobo robots with RoboBlocky, a no-account model trainer |
 | **Leads to** | AP Computer Science Principles, then AP Networking and AP Cybersecurity in high school |
