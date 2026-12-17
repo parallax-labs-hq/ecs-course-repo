@@ -301,3 +301,25 @@
     if (pos === seq.length) { pos = 0; turbo = turbo > 1 ? 1 : 12; sparks($(".wordmark")); }
   });
 })();
+
+// ---------- TEMPORARY gradient trials (parallax 2026-12-17): six numbered lines under the navbar ----------
+// Line 1 = what the site uses now; lines 2-6 = candidates leading into AP CSP's cyan. Remove once one is picked.
+(function () {
+  var top = document.querySelector(".top");
+  if (!top) return;
+  var TRIALS = [
+    ["#22d3ee", "#a78bfa 55%", "#f472d0"],
+    ["#f472d0", "#a78bfa 50%", "#22d3ee"],
+    ["#f6b94a", "#f472d0 50%", "#22d3ee"],
+    ["#f6d28a", "#f472d0 35%", "#a78bfa 65%", "#22d3ee"],
+    ["#fc4db7", "#d949f5 35%", "#6366f1 70%", "#22d3ee"],
+    ["#f6b94a", "#f472d0 33%", "#a855f7 66%", "#38bdf8"]
+  ];
+  var box = document.createElement("div");
+  box.className = "grad-trials";
+  box.innerHTML = TRIALS.map(function (s, i) {
+    var g = "linear-gradient(90deg, " + s.join(", ") + ")";
+    return '<div class="grad-trial"><span class="n">' + (i + 1) + (i === 0 ? " (site now)" : "") + '</span><span class="bar" style="background:' + g + '"></span><span class="hex">' + s.join(" &rarr; ") + "</span></div>";
+  }).join("");
+  top.parentNode.insertBefore(box, top.nextSibling);
+})();
