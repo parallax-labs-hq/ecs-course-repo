@@ -217,7 +217,7 @@ function page({ url, title, body, lede = "", search = "", cls = "", accent = "" 
   <header class="top">
     <div class="top-inner">
       <a class="px-home" href="https://parallax-labs.org/" title="Back to Parallax Labs" aria-label="Back to Parallax Labs">
-        <svg class="px-back" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 L5 8 L10 13"/></svg>${PX_MARK}
+        ${PX_MARK}
       </a>
       <a class="wordmark" href="/" aria-label="${esc(COURSE.name)} home">${WORDMARK}</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
