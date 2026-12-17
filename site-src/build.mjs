@@ -187,7 +187,7 @@ const looseGear = (id) => `<button class="loose-gear" type="button" data-gear="$
 
 // Header pieces
 const PX_MARK = `<svg class="px-mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="px-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472d0"/></linearGradient></defs><rect width="32" height="32" rx="7" fill="#0f1020"/><path d="M6 25 L16 8 L26 25" fill="none" stroke="url(#px-g)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="25" r="2.8" fill="#22d3ee"/><circle cx="26" cy="25" r="2.8" fill="#f472d0"/><circle cx="16" cy="8" r="2.8" fill="#a78bfa"/></svg>`;
-const WORDMARK = `<span class="wm-gear" aria-hidden="true"><svg viewBox="-16 -16 32 32"><path d="${gearPath(10, 15)}"/><circle r="5"/></svg></span><span class="wm-ecs">ECS</span><span class="wm-sub"><span>Exploring</span><span>Computer Science</span></span>`;
+const WORDMARK = `<img class="wm-title" src="/assets/art/title-nav.webp" alt="Exploring CS" width="156" height="36">`;
 
 // ---------- page shell ----------
 const NAV = [["/start/", "Start here"], ["/#workbench", "Units"], ["/calendar/", "Calendar"], ["/handouts/", "Handouts"], ["/tools/", "Tools"]];
@@ -315,7 +315,7 @@ const unitCard = (u) => {
     <div class="hero-inner">
       <div class="hero-copy">
         <p class="eyebrow">${esc(COURSE.eyebrow)}</p>
-        <h1 class="hero-title"><span class="ht-1">Exploring</span><span class="ht-2" data-text="Computer">Computer</span><span class="ht-3" data-text="Science">Science</span></h1>
+        <h1 class="hero-title"><img class="ht-img" src="/assets/art/title.webp" alt="Exploring Computer Science" width="1229" height="283"></h1>
         <p class="lede">${esc(COURSE.lede)}</p>
         <p class="actions"><a class="button" href="/start/">Start here</a><a class="button button-ghost" href="#workbench">Open the workbench</a></p>
       </div>
