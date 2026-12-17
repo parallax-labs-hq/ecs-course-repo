@@ -190,7 +190,7 @@ const PX_MARK = `<svg class="px-mark" viewBox="0 0 32 32" aria-hidden="true"><de
 const WORDMARK = `<span class="wm-gear" aria-hidden="true"><svg viewBox="-16 -16 32 32"><path d="${gearPath(10, 15)}"/><circle r="5"/></svg></span><span class="wm-ecs">ECS</span><span class="wm-sub"><span>Exploring</span><span>Computer Science</span></span>`;
 
 // ---------- page shell ----------
-const NAV = [["/", "Home"], ["/start/", "Start here"], ["/#workbench", "Units"], ["/calendar/", "Calendar"], ["/handouts/", "Handouts"], ["/tools/", "Tools"]];
+const NAV = [["/start/", "Start here"], ["/#workbench", "Units"], ["/calendar/", "Calendar"], ["/handouts/", "Handouts"], ["/tools/", "Tools"]];
 const searchIndex = [];
 function page({ url, title, body, lede = "", search = "", cls = "", accent = "" }) {
   const full = url === "/" ? `${COURSE.name} · Student site` : `${title} · ECS`;
