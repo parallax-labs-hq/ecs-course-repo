@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exploring Computer Science · Student site</title>
+  <meta name="description" content="Six builds, one year, one portfolio. Take a computer apart, code a website, outsmart scammers, bend pixels with Python, teach a machine and race a robot.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0c1a">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ecs.parallax-labs.org/">
+  <link rel="preload" href="/assets/fonts/bungee.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/ecs.css">
+  <script src="/assets/ecs.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="px-home" href="https://parallax-labs.org/" title="Back to Parallax Labs" aria-label="Back to Parallax Labs">
+        <svg class="px-back" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 L5 8 L10 13"/></svg><svg class="px-mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="px-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472d0"/></linearGradient></defs><rect width="32" height="32" rx="7" fill="#0f1020"/><path d="M6 25 L16 8 L26 25" fill="none" stroke="url(#px-g)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="25" r="2.8" fill="#22d3ee"/><circle cx="26" cy="25" r="2.8" fill="#f472d0"/><circle cx="16" cy="8" r="2.8" fill="#a78bfa"/></svg>
+      </a>
+      <a class="wordmark" href="/" aria-label="Exploring Computer Science home"><span class="wm-gear" aria-hidden="true"><svg viewBox="-16 -16 32 32"><path d="M11.82 -2.06L14.93 -1.41L14.93 1.41L11.82 2.06L10.78 5.28L12.91 7.64L11.25 9.92L8.35 8.62L5.62 10.61L5.96 13.77L3.27 14.64L1.69 11.88L-1.69 11.88L-3.27 14.64L-5.96 13.77L-5.62 10.61L-8.35 8.62L-11.25 9.92L-12.91 7.64L-10.78 5.28L-11.82 2.06L-14.93 1.41L-14.93 -1.41L-11.82 -2.06L-10.78 -5.28L-12.91 -7.64L-11.25 -9.92L-8.35 -8.62L-5.62 -10.61L-5.96 -13.77L-3.27 -14.64L-1.69 -11.88L1.69 -11.88L3.27 -14.64L5.96 -13.77L5.62 -10.61L8.35 -8.62L11.25 -9.92L12.91 -7.64L10.78 -5.28Z"/><circle r="5"/></svg></span><span class="wm-ecs">ECS</span><span class="wm-sub"><span>Exploring</span><span>Computer Science</span></span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/" aria-current="page">Home</a></li><li><a href="/start/">Start here</a></li><li><a href="/#workbench">Units</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="top-tools">
+        <button class="tool-btn" type="button" data-blueprint aria-pressed="false" title="Blueprint mode: see how this page is built"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="8" width="38" height="32" rx="3"/><path d="M5 15h38"/><circle class="brass" cx="10" cy="11.5" r="1.3"/><circle class="brass" cx="14.5" cy="11.5" r="1.3"/><path class="acc" d="M17 24l-5 4 5 4M31 24l5 4-5 4M26 22l-4 12"/></svg><span>Blueprint</span></button>
+        <div class="search" role="search">
+          <label class="sr-only" for="q">Search the course</label>
+          <input id="q" type="search" placeholder="Search… ( / )" autocomplete="off">
+          <ol id="q-results" class="q-results" hidden></ol>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+<section class="hero" data-power="on">
+    <div class="hero-art" style="background-image:url('/assets/art/hero.webp')" data-depth="0.6" aria-hidden="true"></div>
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+    <svg class="hero-gears" viewBox="0 0 400 400" aria-hidden="true" data-depth="1.6">
+      <g transform="translate(300 90)" data-spin="0.6"><g class="gear g1"><path d="M55.67 -6.04L69.88 -4.12L69.88 4.12L55.67 6.04L53.75 15.73L66.14 22.93L62.98 30.55L49.13 26.88L43.64 35.10L52.33 46.50L46.50 52.33L35.10 43.64L26.88 49.13L30.55 62.98L22.93 66.14L15.73 53.75L6.04 55.67L4.12 69.88L-4.12 69.88L-6.04 55.67L-15.73 53.75L-22.93 66.14L-30.55 62.98L-26.88 49.13L-35.10 43.64L-46.50 52.33L-52.33 46.50L-43.64 35.10L-49.13 26.88L-62.98 30.55L-66.14 22.93L-53.75 15.73L-55.67 6.04L-69.88 4.12L-69.88 -4.12L-55.67 -6.04L-53.75 -15.73L-66.14 -22.93L-62.98 -30.55L-49.13 -26.88L-43.64 -35.10L-52.33 -46.50L-46.50 -52.33L-35.10 -43.64L-26.88 -49.13L-30.55 -62.98L-22.93 -66.14L-15.73 -53.75L-6.04 -55.67L-4.12 -69.88L4.12 -69.88L6.04 -55.67L15.73 -53.75L22.93 -66.14L30.55 -62.98L26.88 -49.13L35.10 -43.64L46.50 -52.33L52.33 -46.50L43.64 -35.10L49.13 -26.88L62.98 -30.55L66.14 -22.93L53.75 -15.73Z"/><circle r="22.4" class="hub"/><circle r="7.0" class="axle"/></g></g>
+      <g transform="translate(196 150)" data-spin="-1.1"><g class="gear g2"><path d="M31.41 -6.11L39.78 -4.18L39.78 4.18L31.41 6.11L27.99 15.51L33.16 22.37L27.79 28.77L20.14 24.87L11.47 29.87L11.03 38.45L2.79 39.90L-0.56 32.00L-10.42 30.26L-16.27 36.54L-23.51 32.36L-20.99 24.15L-27.43 16.48L-35.95 17.53L-38.81 9.68L-31.61 5.01L-31.61 -5.01L-38.81 -9.68L-35.95 -17.53L-27.43 -16.48L-20.99 -24.15L-23.51 -32.36L-16.27 -36.54L-10.42 -30.26L-0.56 -32.00L2.79 -39.90L11.03 -38.45L11.47 -29.87L20.14 -24.87L27.79 -28.77L33.16 -22.37L27.99 -15.51Z"/><circle r="12.8" class="hub"/><circle r="4.0" class="axle"/></g></g>
+      <g transform="translate(350 220)" data-spin="1.4"><g class="gear g3"><path d="M23.27 -5.86L29.73 -4.03L29.73 4.03L23.27 5.86L19.09 14.54L21.68 20.73L15.39 25.75L9.93 21.85L0.54 23.99L-2.69 29.88L-10.54 28.09L-10.90 21.38L-18.42 15.38L-25.04 16.53L-28.53 9.27L-23.51 4.81L-23.51 -4.81L-28.53 -9.27L-25.04 -16.53L-18.42 -15.38L-10.90 -21.38L-10.54 -28.09L-2.69 -29.88L0.54 -23.99L9.93 -21.85L15.39 -25.75L21.68 -20.73L19.09 -14.54Z"/><circle r="9.6" class="hub"/><circle r="3.0" class="axle"/></g></g>
+    </svg>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Grade 8 elective · Gullwing Middle School · Kestrel Bay</p>
+        <h1 class="hero-title"><span class="ht-1">Exploring</span><span class="ht-2" data-text="Computer">Computer</span><span class="ht-3" data-text="Science">Science</span></h1>
+        <p class="lede">Six builds, one year, one portfolio. Take a computer apart, code a website, outsmart scammers, bend pixels with Python, teach a machine and race a robot.</p>
+        <p class="actions"><a class="button" href="/start/">Start here</a><a class="button button-ghost" href="#workbench">Open the workbench</a></p>
+      </div>
+      <div class="device" aria-label="Course status panel">
+        <div class="device-top"><span class="screw s1"></span><span class="screw s2"></span><span>Gizmo status</span>
+          <button class="power-switch" type="button" data-power-switch aria-pressed="true" title="Lights on, lights off"><span class="knob"></span><span class="sr-only">Power</span></button>
+        </div>
+        <ol class="led-list">
+          <li data-from="0" data-to="1" style="--unit:#22d3ee"><span class="bulb"></span><a href="/unit-1/"><b>U1</b> Portfolio Website</a><span class="state" data-state>Queued</span></li><li data-from="1" data-to="3" style="--unit:#4cc0e8"><span class="bulb"></span><a href="/unit-2/"><b>U2</b> PC Hardware and Productivity</a><span class="state" data-state>Queued</span></li><li data-from="3" data-to="4" style="--unit:#76ace2"><span class="bulb"></span><a href="/unit-3/"><b>U3</b> Cyber Hygiene and CyberPatriot</a><span class="state" data-state>Queued</span></li><li data-from="5" data-to="7" style="--unit:#a099dc"><span class="bulb"></span><a href="/unit-4/"><b>U4</b> Python Programming</a><span class="state" data-state>Queued</span></li><li data-from="7" data-to="7" style="--unit:#ca85d6"><span class="bulb"></span><a href="/unit-5/"><b>U5</b> Teach an AI</a><span class="state" data-state>Queued</span></li><li data-from="8" data-to="9" style="--unit:#f472d0"><span class="bulb"></span><a href="/unit-6/"><b>U6</b> Robotics and the CSTEM Challenge</a><span class="state" data-state>Queued</span></li>
+        </ol>
+        <div class="battery" aria-hidden="true"><span class="battery-fill" data-year-fill></span><span class="battery-label" data-year-label>School year</span></div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <section class="drawers" aria-label="Quick links"><a class="drawer reveal" href="/start/"><span class="drawer-art" style="background-image:url('/assets/art/start.webp')" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="15" cy="24" r="8"/><circle class="brass" cx="15" cy="24" r="2.5"/><path class="acc" d="M23 24h19M36 24v6M41 24v5"/></svg><b>Start here</b><span>Workshop rules, AI rules and the workshop agreement.</span></span></a><a class="drawer reveal" href="/calendar/"><span class="drawer-art" style="background-image:url('/assets/art/calendar.webp')" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="6" y="10" width="36" height="31" rx="3"/><path d="M6 19h36M15 6v8M33 6v8"/><path class="acc" d="M13 26h4M22 26h4M31 26h4M13 33h4M22 33h4"/></svg><b>Calendar</b><span>Which build happens when.</span></span></a><a class="drawer reveal" href="/handouts/"><span class="drawer-art" style="background-image:url('/assets/art/handouts.webp')" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M14 18V6h20v12"/><rect x="6" y="18" width="36" height="16" rx="3"/><path d="M14 28h20v14H14z"/><path class="acc" d="M18 33h12M18 37h8"/></svg><b>Handouts</b><span>Tinker log, AI disclosure, portfolio checklist.</span></span></a><a class="drawer reveal" href="/tools/"><span class="drawer-art" style="background-image:url('/assets/art/tools.webp')" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M30 6a9 9 0 0 0-8 12L7 33a4 4 0 0 0 6 6l15-15a9 9 0 0 0 12-8l-6 3-4-1-1-4z"/><circle class="brass" cx="10" cy="36" r="1.3"/></svg><b>Tools</b><span>Google Sites, CodeHS, RoboBlocky and the rest.</span></span></a></section>
+    <div class="divider divider-0" aria-hidden="true">
+  <svg viewBox="0 0 1200 70" preserveAspectRatio="xMidYMid meet">
+    <path class="trace" d="M0 35H520M680 35H1200"/>
+    <circle class="led" cx="40" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="1160" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="82" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="1118" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="124" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="1076" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="166" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="1034" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="208" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="992" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="250" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="950" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="292" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="908" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="334" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="866" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="376" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="824" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="418" cy="35" r="4.5" style="--k:9"/><circle class="led" cx="782" cy="35" r="4.5" style="--k:9"/>
+    <g transform="translate(560 35)" data-spin="1"><g class="gear g1"><path d="M23.75 -3.44L29.91 -2.35L29.91 2.35L23.75 3.44L22.29 8.89L27.08 12.92L24.72 16.99L18.85 14.86L14.86 18.85L16.99 24.72L12.92 27.08L8.89 22.29L3.44 23.75L2.35 29.91L-2.35 29.91L-3.44 23.75L-8.89 22.29L-12.92 27.08L-16.99 24.72L-14.86 18.85L-18.85 14.86L-24.72 16.99L-27.08 12.92L-22.29 8.89L-23.75 3.44L-29.91 2.35L-29.91 -2.35L-23.75 -3.44L-22.29 -8.89L-27.08 -12.92L-24.72 -16.99L-18.85 -14.86L-14.86 -18.85L-16.99 -24.72L-12.92 -27.08L-8.89 -22.29L-3.44 -23.75L-2.35 -29.91L2.35 -29.91L3.44 -23.75L8.89 -22.29L12.92 -27.08L16.99 -24.72L14.86 -18.85L18.85 -14.86L24.72 -16.99L27.08 -12.92L22.29 -8.89Z"/><circle r="9.6" class="hub"/><circle r="3.0" class="axle"/></g></g>
+    <g transform="translate(621 47)" data-spin="-1.5"><g class="gear g2"><path d="M15.63 -3.43L19.86 -2.35L19.86 2.35L15.63 3.43L13.48 8.63L15.71 12.38L12.38 15.71L8.63 13.48L3.43 15.63L2.35 19.86L-2.35 19.86L-3.43 15.63L-8.63 13.48L-12.38 15.71L-15.71 12.38L-13.48 8.63L-15.63 3.43L-19.86 2.35L-19.86 -2.35L-15.63 -3.43L-13.48 -8.63L-15.71 -12.38L-12.38 -15.71L-8.63 -13.48L-3.43 -15.63L-2.35 -19.86L2.35 -19.86L3.43 -15.63L8.63 -13.48L12.38 -15.71L15.71 -12.38L13.48 -8.63Z"/><circle r="6.4" class="hub"/><circle r="2.0" class="axle"/></g></g>
+    <g transform="translate(650 20)" data-spin="2"><g class="gear g3"><path d="M10.74 -3.18L13.83 -2.19L13.83 2.19L10.74 3.18L8.12 7.71L8.81 10.88L5.02 13.07L2.61 10.89L-2.61 10.89L-5.02 13.07L-8.81 10.88L-8.12 7.71L-10.74 3.18L-13.83 2.19L-13.83 -2.19L-10.74 -3.18L-8.12 -7.71L-8.81 -10.88L-5.02 -13.07L-2.61 -10.89L2.61 -10.89L5.02 -13.07L8.81 -10.88L8.12 -7.71Z"/><circle r="4.5" class="hub"/><circle r="1.4" class="axle"/></g></g>
+  </svg><span class="divider-label">The workbench</span></div>
+    <section id="workbench" class="workbench">
+      <div class="section-head"><p class="eyebrow">Six builds · one portfolio</p><h2>The workbench</h2><p class="muted">Every unit is one build. Flip a card to see its missions. The battery fills as you check missions off on the unit page.</p></div>
+      <div class="bench-grid"><article class="bench-card reveal" style="--unit:#22d3ee" data-tilt>
+    <div class="flip">
+      <div class="face front">
+        <a class="bench-art" href="/unit-1/" tabindex="-1" aria-hidden="true" style="background-image:url('/assets/art/unit-1.webp')"><span class="bench-num">1</span></a>
+        <div class="plate">
+          <span class="screw s1"></span><span class="screw s2"></span>
+          <p class="plate-top"><span class="code">WEB</span><span>August-September</span></p>
+          <h3><a href="/unit-1/"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="8" width="38" height="32" rx="3"/><path d="M5 15h38"/><circle class="brass" cx="10" cy="11.5" r="1.3"/><circle class="brass" cx="14.5" cy="11.5" r="1.3"/><path class="acc" d="M17 24l-5 4 5 4M31 24l5 4-5 4M26 22l-4 12"/></svg><span>Portfolio Website</span></a></h3>
+          <p>Build the home base that holds everything you make this year.</p>
+          <p class="plate-foot"><span class="charge" data-charge="/unit-1/"><i></i><i></i><i></i><i></i><i></i></span><button class="flip-btn" type="button" data-flip aria-label="Show the missions for unit 1">Missions ↻</button></p>
+        </div>
+      </div>
+      <div class="face back" aria-hidden="true">
+        <p class="plate-top"><span class="code">WEB</span><span>Blueprint</span></p>
+        <h3>My Workshop portfolio</h3>
+        <ol class="mission-mini"><li><b>Blueprint</b></li><li><b>Bare metal</b></li><li><b>Paint job</b></li><li><b>Assembly</b></li><li><b>Credits roll</b></li><li><b>Launch</b></li></ol>
+        <p class="plate-foot"><a class="button button-small" href="/unit-1/" tabindex="-1">Open unit 1</a><button class="flip-btn" type="button" data-flip tabindex="-1" aria-label="Flip back">↺</button></p>
+      </div>
+    </div>
+  </article>
+<article class="bench-card reveal" style="--unit:#4cc0e8" data-tilt>
+    <div class="flip">
+      <div class="face front">
+        <a class="bench-art" href="/unit-2/" tabindex="-1" aria-hidden="true" style="background-image:url('/assets/art/unit-2.webp')"><span class="bench-num">2</span></a>
+        <div class="plate">
+          <span class="screw s1"></span><span class="screw s2"></span>
+          <p class="plate-top"><span class="code">PCB</span><span>September-November</span></p>
+          <h3><a href="/unit-2/"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="13" y="13" width="22" height="22" rx="2"/><rect class="acc" x="19" y="19" width="10" height="10" rx="1"/><path d="M18 13V7M24 13V7M30 13V7M18 41v-6M24 41v-6M30 41v-6M13 18H7M13 24H7M13 30H7M41 18h-6M41 24h-6M41 30h-6"/><circle class="brass" cx="16.5" cy="16.5" r="1.2"/></svg><span>PC Hardware and Productivity</span></a></h3>
+          <p>Shrink down, climb inside the machine and build three PCs on paper.</p>
+          <p class="plate-foot"><span class="charge" data-charge="/unit-2/"><i></i><i></i><i></i><i></i><i></i></span><button class="flip-btn" type="button" data-flip aria-label="Show the missions for unit 2">Missions ↻</button></p>
+        </div>
+      </div>
+      <div class="face back" aria-hidden="true">
+        <p class="plate-top"><span class="code">PCB</span><span>Blueprint</span></p>
+        <h3>Three PC builds</h3>
+        <ol class="mission-mini"><li><b>Teardown</b></li><li><b>Build 1</b></li><li><b>Build 2</b></li><li><b>Build 3</b></li><li><b>Power check</b></li><li><b>Pitch</b></li></ol>
+        <p class="plate-foot"><a class="button button-small" href="/unit-2/" tabindex="-1">Open unit 2</a><button class="flip-btn" type="button" data-flip tabindex="-1" aria-label="Flip back">↺</button></p>
+      </div>
+    </div>
+  </article>
+<article class="bench-card reveal" style="--unit:#76ace2" data-tilt>
+    <div class="flip">
+      <div class="face front">
+        <a class="bench-art" href="/unit-3/" tabindex="-1" aria-hidden="true" style="background-image:url('/assets/art/unit-3.webp')"><span class="bench-num">3</span></a>
+        <div class="plate">
+          <span class="screw s1"></span><span class="screw s2"></span>
+          <p class="plate-top"><span class="code">CYB</span><span>November-December</span></p>
+          <h3><a href="/unit-3/"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 5l15 6v11c0 10-7 17-15 21C16 39 9 32 9 22V11z"/><rect class="acc" x="18" y="21" width="12" height="10" rx="2"/><path class="acc" d="M20.5 21v-3a3.5 3.5 0 0 1 7 0v3"/><circle class="brass" cx="24" cy="26" r="1.3"/></svg><span>Cyber Hygiene and CyberPatriot</span></a></h3>
+          <p>Learn the tricks before someone tries them on you.</p>
+          <p class="plate-foot"><span class="charge" data-charge="/unit-3/"><i></i><i></i><i></i><i></i><i></i></span><button class="flip-btn" type="button" data-flip aria-label="Show the missions for unit 3">Missions ↻</button></p>
+        </div>
+      </div>
+      <div class="face back" aria-hidden="true">
+        <p class="plate-top"><span class="code">CYB</span><span>Blueprint</span></p>
+        <h3>Cyber safety guide</h3>
+        <ol class="mission-mini"><li><b>Password lab</b></li><li><b>Spot the phish</b></li><li><b>Data trail</b></li><li><b>Lockdown</b></li><li><b>Guide</b></li></ol>
+        <p class="plate-foot"><a class="button button-small" href="/unit-3/" tabindex="-1">Open unit 3</a><button class="flip-btn" type="button" data-flip tabindex="-1" aria-label="Flip back">↺</button></p>
+      </div>
+    </div>
+  </article>
+<article class="bench-card reveal" style="--unit:#a099dc" data-tilt>
+    <div class="flip">
+      <div class="face front">
+        <a class="bench-art" href="/unit-4/" tabindex="-1" aria-hidden="true" style="background-image:url('/assets/art/unit-4.webp')"><span class="bench-num">4</span></a>
+        <div class="plate">
+          <span class="screw s1"></span><span class="screw s2"></span>
+          <p class="plate-top"><span class="code">PY</span><span>January-March</span></p>
+          <h3><a href="/unit-4/"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="9" width="38" height="30" rx="3"/><path d="M5 16h38"/><path class="acc" d="M12 24l5 4-5 4M21 32h9"/><circle class="brass" cx="38" cy="12.5" r="1.3"/></svg><span>Python Programming</span></a></h3>
+          <p>Pictures are just numbers. Write code that changes them.</p>
+          <p class="plate-foot"><span class="charge" data-charge="/unit-4/"><i></i><i></i><i></i><i></i><i></i></span><button class="flip-btn" type="button" data-flip aria-label="Show the missions for unit 4">Missions ↻</button></p>
+        </div>
+      </div>
+      <div class="face back" aria-hidden="true">
+        <p class="plate-top"><span class="code">PY</span><span>Blueprint</span></p>
+        <h3>Image filter app</h3>
+        <ol class="mission-mini"><li><b>Hello</b></li><li><b>Decisions</b></li><li><b>Loops</b></li><li><b>Functions</b></li><li><b>Pixels</b></li><li><b>Filter app</b></li></ol>
+        <p class="plate-foot"><a class="button button-small" href="/unit-4/" tabindex="-1">Open unit 4</a><button class="flip-btn" type="button" data-flip tabindex="-1" aria-label="Flip back">↺</button></p>
+      </div>
+    </div>
+  </article>
+<article class="bench-card reveal" style="--unit:#ca85d6" data-tilt>
+    <div class="flip">
+      <div class="face front">
+        <a class="bench-art" href="/unit-5/" tabindex="-1" aria-hidden="true" style="background-image:url('/assets/art/unit-5.webp')"><span class="bench-num">5</span></a>
+        <div class="plate">
+          <span class="screw s1"></span><span class="screw s2"></span>
+          <p class="plate-top"><span class="code">AI</span><span>March</span></p>
+          <h3><a href="/unit-5/"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 9c-3-4-11-3-11 3-5 1-6 8-2 10-3 4 0 10 5 9 1 5 8 6 8 1V9z"/><path d="M24 9c3-4 11-3 11 3 5 1 6 8 2 10 3 4 0 10-5 9-1 5-8 6-8 1"/><path class="acc" d="M17 18h4l2 4M31 18h-4M29 28h-5M19 27l3-3"/><circle class="brass" cx="24" cy="40" r="1.5"/></svg><span>Teach an AI</span></a></h3>
+          <p>Train a machine with examples, catch its mistakes, then make it better.</p>
+          <p class="plate-foot"><span class="charge" data-charge="/unit-5/"><i></i><i></i><i></i><i></i><i></i></span><button class="flip-btn" type="button" data-flip aria-label="Show the missions for unit 5">Missions ↻</button></p>
+        </div>
+      </div>
+      <div class="face back" aria-hidden="true">
+        <p class="plate-top"><span class="code">AI</span><span>Blueprint</span></p>
+        <h3>Gullwing sorter</h3>
+        <ol class="mission-mini"><li><b>Rules vs. examples</b></li><li><b>Pick a problem</b></li><li><b>Collect</b></li><li><b>Train and test</b></li><li><b>Fix it</b></li><li><b>Model card</b></li><li><b>Verdict</b></li></ol>
+        <p class="plate-foot"><a class="button button-small" href="/unit-5/" tabindex="-1">Open unit 5</a><button class="flip-btn" type="button" data-flip tabindex="-1" aria-label="Flip back">↺</button></p>
+      </div>
+    </div>
+  </article>
+<article class="bench-card reveal" style="--unit:#f472d0" data-tilt>
+    <div class="flip">
+      <div class="face front">
+        <a class="bench-art" href="/unit-6/" tabindex="-1" aria-hidden="true" style="background-image:url('/assets/art/unit-6.webp')"><span class="bench-num">6</span></a>
+        <div class="plate">
+          <span class="screw s1"></span><span class="screw s2"></span>
+          <p class="plate-top"><span class="code">BOT</span><span>April-May</span></p>
+          <h3><a href="/unit-6/"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="12" y="14" width="24" height="18" rx="4"/><path d="M24 14V8"/><circle class="brass" cx="24" cy="7" r="2"/><circle class="acc" cx="19" cy="22" r="2.5"/><circle class="acc" cx="29" cy="22" r="2.5"/><path d="M19 28h10M8 20v8M40 20v8"/><circle cx="16" cy="38" r="4"/><circle cx="32" cy="38" r="4"/><path d="M20 38h8"/></svg><span>Robotics and the CSTEM Challenge</span></a></h3>
+          <p>Program a robot to beat the clock.</p>
+          <p class="plate-foot"><span class="charge" data-charge="/unit-6/"><i></i><i></i><i></i><i></i><i></i></span><button class="flip-btn" type="button" data-flip aria-label="Show the missions for unit 6">Missions ↻</button></p>
+        </div>
+      </div>
+      <div class="face back" aria-hidden="true">
+        <p class="plate-top"><span class="code">BOT</span><span>Blueprint</span></p>
+        <h3>CSTEM Challenge run</h3>
+        <ol class="mission-mini"><li><b>Meet the bot</b></li><li><b>First moves</b></li><li><b>Sense it</b></li><li><b>Sequence</b></li><li><b>Time trial</b></li><li><b>Jobs talk</b></li></ol>
+        <p class="plate-foot"><a class="button button-small" href="/unit-6/" tabindex="-1">Open unit 6</a><button class="flip-btn" type="button" data-flip tabindex="-1" aria-label="Flip back">↺</button></p>
+      </div>
+    </div>
+  </article></div>
+    </section>
+    <div class="divider divider-1" aria-hidden="true">
+  <svg viewBox="0 0 1200 70" preserveAspectRatio="xMidYMid meet">
+    <path class="trace" d="M0 35H470M730 35H1200"/>
+    <circle class="led" cx="60" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="1140" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="102" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="1098" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="144" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="1056" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="186" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="1014" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="228" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="972" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="270" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="930" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="312" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="888" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="354" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="846" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="396" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="804" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="438" cy="35" r="4.5" style="--k:9"/><circle class="led" cx="762" cy="35" r="4.5" style="--k:9"/>
+    <g transform="translate(540 35)" data-spin="1"><g class="gear g1"><path d="M23.75 -3.44L29.91 -2.35L29.91 2.35L23.75 3.44L22.29 8.89L27.08 12.92L24.72 16.99L18.85 14.86L14.86 18.85L16.99 24.72L12.92 27.08L8.89 22.29L3.44 23.75L2.35 29.91L-2.35 29.91L-3.44 23.75L-8.89 22.29L-12.92 27.08L-16.99 24.72L-14.86 18.85L-18.85 14.86L-24.72 16.99L-27.08 12.92L-22.29 8.89L-23.75 3.44L-29.91 2.35L-29.91 -2.35L-23.75 -3.44L-22.29 -8.89L-27.08 -12.92L-24.72 -16.99L-18.85 -14.86L-14.86 -18.85L-16.99 -24.72L-12.92 -27.08L-8.89 -22.29L-3.44 -23.75L-2.35 -29.91L2.35 -29.91L3.44 -23.75L8.89 -22.29L12.92 -27.08L16.99 -24.72L14.86 -18.85L18.85 -14.86L24.72 -16.99L27.08 -12.92L22.29 -8.89Z"/><circle r="9.6" class="hub"/><circle r="3.0" class="axle"/></g></g>
+    <g transform="translate(600 23)" data-spin="-1.5"><g class="gear g2"><path d="M15.63 -3.43L19.86 -2.35L19.86 2.35L15.63 3.43L13.48 8.63L15.71 12.38L12.38 15.71L8.63 13.48L3.43 15.63L2.35 19.86L-2.35 19.86L-3.43 15.63L-8.63 13.48L-12.38 15.71L-15.71 12.38L-13.48 8.63L-15.63 3.43L-19.86 2.35L-19.86 -2.35L-15.63 -3.43L-13.48 -8.63L-15.71 -12.38L-12.38 -15.71L-8.63 -13.48L-3.43 -15.63L-2.35 -19.86L2.35 -19.86L3.43 -15.63L8.63 -13.48L12.38 -15.71L15.71 -12.38L13.48 -8.63Z"/><circle r="6.4" class="hub"/><circle r="2.0" class="axle"/></g></g>
+    <g transform="translate(655 44)" data-spin="2"><g class="gear g3"><path d="M10.74 -3.18L13.83 -2.19L13.83 2.19L10.74 3.18L8.12 7.71L8.81 10.88L5.02 13.07L2.61 10.89L-2.61 10.89L-5.02 13.07L-8.81 10.88L-8.12 7.71L-10.74 3.18L-13.83 2.19L-13.83 -2.19L-10.74 -3.18L-8.12 -7.71L-8.81 -10.88L-5.02 -13.07L-2.61 -10.89L2.61 -10.89L5.02 -13.07L8.81 -10.88L8.12 -7.71Z"/><circle r="4.5" class="hub"/><circle r="1.4" class="axle"/></g></g>
+  </svg><span class="divider-label">Pixel peeper</span></div>
+    <section class="peeper reveal" aria-labelledby="peeper-t">
+      <div class="peeper-copy">
+        <p class="eyebrow">Unit 4 preview</p>
+        <h2 id="peeper-t">Every picture is just numbers</h2>
+        <p>Move over the picture. Every dot is three numbers: red, green and blue. A filter is a little program that changes those numbers. In Unit 4 you write your own in Python.</p>
+        <div class="filter-bank" role="group" aria-label="Filters">
+          <button class="chip-btn" type="button" data-filter="none" aria-pressed="true">Original</button>
+          <button class="chip-btn" type="button" data-filter="gray" aria-pressed="false">Grayscale</button>
+          <button class="chip-btn" type="button" data-filter="invert" aria-pressed="false">Invert</button>
+          <button class="chip-btn" type="button" data-filter="gullwing" aria-pressed="false">Gullwing</button>
+          <button class="chip-btn" type="button" data-filter="pixel" aria-pressed="false">Chunky</button>
+        </div>
+        <pre class="code-peek" aria-live="polite"><code data-filter-code># pick a filter</code></pre>
+      </div>
+      <div class="peeper-stage">
+        <canvas width="640" height="360" data-peeper data-src="/assets/art/unit-4.webp" aria-label="A picture you can run filters on"></canvas>
+        <div class="loupe" data-loupe hidden><span class="swatch"></span><span data-rgb>R 0 · G 0 · B 0</span></div>
+      </div>
+    </section>
+    <div class="divider divider-0" aria-hidden="true">
+  <svg viewBox="0 0 1200 70" preserveAspectRatio="xMidYMid meet">
+    <path class="trace" d="M0 35H520M680 35H1200"/>
+    <circle class="led" cx="40" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="1160" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="82" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="1118" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="124" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="1076" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="166" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="1034" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="208" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="992" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="250" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="950" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="292" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="908" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="334" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="866" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="376" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="824" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="418" cy="35" r="4.5" style="--k:9"/><circle class="led" cx="782" cy="35" r="4.5" style="--k:9"/>
+    <g transform="translate(560 35)" data-spin="1"><g class="gear g1"><path d="M23.75 -3.44L29.91 -2.35L29.91 2.35L23.75 3.44L22.29 8.89L27.08 12.92L24.72 16.99L18.85 14.86L14.86 18.85L16.99 24.72L12.92 27.08L8.89 22.29L3.44 23.75L2.35 29.91L-2.35 29.91L-3.44 23.75L-8.89 22.29L-12.92 27.08L-16.99 24.72L-14.86 18.85L-18.85 14.86L-24.72 16.99L-27.08 12.92L-22.29 8.89L-23.75 3.44L-29.91 2.35L-29.91 -2.35L-23.75 -3.44L-22.29 -8.89L-27.08 -12.92L-24.72 -16.99L-18.85 -14.86L-14.86 -18.85L-16.99 -24.72L-12.92 -27.08L-8.89 -22.29L-3.44 -23.75L-2.35 -29.91L2.35 -29.91L3.44 -23.75L8.89 -22.29L12.92 -27.08L16.99 -24.72L14.86 -18.85L18.85 -14.86L24.72 -16.99L27.08 -12.92L22.29 -8.89Z"/><circle r="9.6" class="hub"/><circle r="3.0" class="axle"/></g></g>
+    <g transform="translate(621 47)" data-spin="-1.5"><g class="gear g2"><path d="M15.63 -3.43L19.86 -2.35L19.86 2.35L15.63 3.43L13.48 8.63L15.71 12.38L12.38 15.71L8.63 13.48L3.43 15.63L2.35 19.86L-2.35 19.86L-3.43 15.63L-8.63 13.48L-12.38 15.71L-15.71 12.38L-13.48 8.63L-15.63 3.43L-19.86 2.35L-19.86 -2.35L-15.63 -3.43L-13.48 -8.63L-15.71 -12.38L-12.38 -15.71L-8.63 -13.48L-3.43 -15.63L-2.35 -19.86L2.35 -19.86L3.43 -15.63L8.63 -13.48L12.38 -15.71L15.71 -12.38L13.48 -8.63Z"/><circle r="6.4" class="hub"/><circle r="2.0" class="axle"/></g></g>
+    <g transform="translate(650 20)" data-spin="2"><g class="gear g3"><path d="M10.74 -3.18L13.83 -2.19L13.83 2.19L10.74 3.18L8.12 7.71L8.81 10.88L5.02 13.07L2.61 10.89L-2.61 10.89L-5.02 13.07L-8.81 10.88L-8.12 7.71L-10.74 3.18L-13.83 2.19L-13.83 -2.19L-10.74 -3.18L-8.12 -7.71L-8.81 -10.88L-5.02 -13.07L-2.61 -10.89L2.61 -10.89L5.02 -13.07L8.81 -10.88L8.12 -7.71Z"/><circle r="4.5" class="hub"/><circle r="1.4" class="axle"/></g></g>
+  </svg><span class="divider-label">About the course</span></div>
+    <section class="spec-sheet reveal">
+      <div class="plate plate-wide"><span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+        <p class="plate-top"><span class="code">SPEC</span><span>Model ECS-8</span></p>
+        <dl class="facts"><div><dt>Course</dt><dd>Exploring Computer Science (ECS), grade 8 elective</dd></div><div><dt>Length</dt><dd>One school year, two 18-week semesters, about 5 hours a week</dd></div><div><dt>Approach</dt><dd>Project-based: six builds, one portfolio that grows all year</dd></div><div><dt>Tools</dt><dd>Google Sites, CodeHS (HTML, CSS and Python), spreadsheets and slides, Barobo robots with RoboBlocky, a no-account model trainer</dd></div><div><dt>Leads to</dt><dd>AP Computer Science Principles, then AP Networking and AP Cybersecurity in high school</dd></div></dl>
+      </div>
+    </section>
+  </div>
+  </main>
+  <footer class="foot">
+    <div class="divider divider-1" aria-hidden="true">
+  <svg viewBox="0 0 1200 70" preserveAspectRatio="xMidYMid meet">
+    <path class="trace" d="M0 35H470M730 35H1200"/>
+    <circle class="led" cx="60" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="1140" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="102" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="1098" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="144" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="1056" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="186" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="1014" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="228" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="972" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="270" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="930" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="312" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="888" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="354" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="846" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="396" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="804" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="438" cy="35" r="4.5" style="--k:9"/><circle class="led" cx="762" cy="35" r="4.5" style="--k:9"/>
+    <g transform="translate(540 35)" data-spin="1"><g class="gear g1"><path d="M23.75 -3.44L29.91 -2.35L29.91 2.35L23.75 3.44L22.29 8.89L27.08 12.92L24.72 16.99L18.85 14.86L14.86 18.85L16.99 24.72L12.92 27.08L8.89 22.29L3.44 23.75L2.35 29.91L-2.35 29.91L-3.44 23.75L-8.89 22.29L-12.92 27.08L-16.99 24.72L-14.86 18.85L-18.85 14.86L-24.72 16.99L-27.08 12.92L-22.29 8.89L-23.75 3.44L-29.91 2.35L-29.91 -2.35L-23.75 -3.44L-22.29 -8.89L-27.08 -12.92L-24.72 -16.99L-18.85 -14.86L-14.86 -18.85L-16.99 -24.72L-12.92 -27.08L-8.89 -22.29L-3.44 -23.75L-2.35 -29.91L2.35 -29.91L3.44 -23.75L8.89 -22.29L12.92 -27.08L16.99 -24.72L14.86 -18.85L18.85 -14.86L24.72 -16.99L27.08 -12.92L22.29 -8.89Z"/><circle r="9.6" class="hub"/><circle r="3.0" class="axle"/></g></g>
+    <g transform="translate(600 23)" data-spin="-1.5"><g class="gear g2"><path d="M15.63 -3.43L19.86 -2.35L19.86 2.35L15.63 3.43L13.48 8.63L15.71 12.38L12.38 15.71L8.63 13.48L3.43 15.63L2.35 19.86L-2.35 19.86L-3.43 15.63L-8.63 13.48L-12.38 15.71L-15.71 12.38L-13.48 8.63L-15.63 3.43L-19.86 2.35L-19.86 -2.35L-15.63 -3.43L-13.48 -8.63L-15.71 -12.38L-12.38 -15.71L-8.63 -13.48L-3.43 -15.63L-2.35 -19.86L2.35 -19.86L3.43 -15.63L8.63 -13.48L12.38 -15.71L15.71 -12.38L13.48 -8.63Z"/><circle r="6.4" class="hub"/><circle r="2.0" class="axle"/></g></g>
+    <g transform="translate(655 44)" data-spin="2"><g class="gear g3"><path d="M10.74 -3.18L13.83 -2.19L13.83 2.19L10.74 3.18L8.12 7.71L8.81 10.88L5.02 13.07L2.61 10.89L-2.61 10.89L-5.02 13.07L-8.81 10.88L-8.12 7.71L-10.74 3.18L-13.83 2.19L-13.83 -2.19L-10.74 -3.18L-8.12 -7.71L-8.81 -10.88L-5.02 -13.07L-2.61 -10.89L2.61 -10.89L5.02 -13.07L8.81 -10.88L8.12 -7.71Z"/><circle r="4.5" class="hub"/><circle r="1.4" class="axle"/></g></g>
+  </svg></div>
+    <div class="foot-grid">
+      <div>
+        <p class="foot-title">ECS workshop</p>
+        <p>Part of the <a href="https://parallax-labs.org/ai-edu/">AI Education curriculum</a>. Source: <a href="https://github.com/parallax-labs-hq/ecs-course-repo">parallax-labs-hq/ecs-course-repo</a> · MIT License.</p>
+        <p class="muted"><a class="foot-px" href="https://parallax-labs.org/"><svg class="px-mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="px-g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472d0"/></linearGradient></defs><rect width="32" height="32" rx="7" fill="#0f1020"/><path d="M6 25 L16 8 L26 25" fill="none" stroke="url(#px-g2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="25" r="2.8" fill="#22d3ee"/><circle cx="26" cy="25" r="2.8" fill="#f472d0"/><circle cx="16" cy="8" r="2.8" fill="#a78bfa"/></svg> Parallax Labs</a> · an independent project.</p>
+      </div>
+      <div class="gear-jar" data-gear-jar>
+        <p class="foot-title">Sprocket's gear jar</p>
+        <p class="jar-row"><span class="jar-slot" data-slot="u1" title="Unit 1"></span><span class="jar-slot" data-slot="u2" title="Unit 2"></span><span class="jar-slot" data-slot="u3" title="Unit 3"></span><span class="jar-slot" data-slot="u4" title="Unit 4"></span><span class="jar-slot" data-slot="u5" title="Unit 5"></span><span class="jar-slot" data-slot="u6" title="Unit 6"></span></p>
+        <p class="muted small" data-jar-note>Sprocket, the workshop's wind-up gremlin, hid a loose gear on every unit page. Find all 6.</p>
+      </div>
+    </div>
+  </footer>
+  <dialog class="modal" id="sprocket-modal" aria-labelledby="sprocket-t">
+    <div class="modal-bar"><span>Workshop alert</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <div class="sprocket-face" aria-hidden="true"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="12" y="14" width="24" height="18" rx="4"/><path d="M24 14V8"/><circle class="brass" cx="24" cy="7" r="2"/><circle class="acc" cx="19" cy="22" r="2.5"/><circle class="acc" cx="29" cy="22" r="2.5"/><path d="M19 28h10M8 20v8M40 20v8"/><circle cx="16" cy="38" r="4"/><circle cx="32" cy="38" r="4"/><path d="M20 38h8"/></svg></div>
+      <h3 id="sprocket-t">You fixed Sprocket!</h3>
+      <p>All 6 gears are back. Sprocket promises to stop hiding them. (Sprocket is lying.)</p>
+      <p class="actions"><button class="button" type="button" data-close>Wind it up</button><button class="button button-ghost" type="button" data-jar-reset>Hide them again</button></p>
+    </div>
+  </dialog>
+</body>
+</html>

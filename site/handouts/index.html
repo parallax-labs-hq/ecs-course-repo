@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handouts · ECS</title>
+  <meta name="description" content="Six builds, one year, one portfolio. Take a computer apart, code a website, outsmart scammers, bend pixels with Python, teach a machine and race a robot.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0c1a">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ecs.parallax-labs.org/handouts/">
+  <link rel="preload" href="/assets/fonts/bungee.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/ecs.css">
+  <script src="/assets/ecs.js" defer></script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="px-home" href="https://parallax-labs.org/" title="Back to Parallax Labs" aria-label="Back to Parallax Labs">
+        <svg class="px-back" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 L5 8 L10 13"/></svg><svg class="px-mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="px-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472d0"/></linearGradient></defs><rect width="32" height="32" rx="7" fill="#0f1020"/><path d="M6 25 L16 8 L26 25" fill="none" stroke="url(#px-g)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="25" r="2.8" fill="#22d3ee"/><circle cx="26" cy="25" r="2.8" fill="#f472d0"/><circle cx="16" cy="8" r="2.8" fill="#a78bfa"/></svg>
+      </a>
+      <a class="wordmark" href="/" aria-label="Exploring Computer Science home"><span class="wm-gear" aria-hidden="true"><svg viewBox="-16 -16 32 32"><path d="M11.82 -2.06L14.93 -1.41L14.93 1.41L11.82 2.06L10.78 5.28L12.91 7.64L11.25 9.92L8.35 8.62L5.62 10.61L5.96 13.77L3.27 14.64L1.69 11.88L-1.69 11.88L-3.27 14.64L-5.96 13.77L-5.62 10.61L-8.35 8.62L-11.25 9.92L-12.91 7.64L-10.78 5.28L-11.82 2.06L-14.93 1.41L-14.93 -1.41L-11.82 -2.06L-10.78 -5.28L-12.91 -7.64L-11.25 -9.92L-8.35 -8.62L-5.62 -10.61L-5.96 -13.77L-3.27 -14.64L-1.69 -11.88L1.69 -11.88L3.27 -14.64L5.96 -13.77L5.62 -10.61L8.35 -8.62L11.25 -9.92L12.91 -7.64L10.78 -5.28Z"/><circle r="5"/></svg></span><span class="wm-ecs">ECS</span><span class="wm-sub"><span>Exploring</span><span>Computer Science</span></span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li><li><a href="/start/">Start here</a></li><li><a href="/#workbench">Units</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/" aria-current="page">Handouts</a></li><li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="top-tools">
+        <button class="tool-btn" type="button" data-blueprint aria-pressed="false" title="Blueprint mode: see how this page is built"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="8" width="38" height="32" rx="3"/><path d="M5 15h38"/><circle class="brass" cx="10" cy="11.5" r="1.3"/><circle class="brass" cx="14.5" cy="11.5" r="1.3"/><path class="acc" d="M17 24l-5 4 5 4M31 24l5 4-5 4M26 22l-4 12"/></svg><span>Blueprint</span></button>
+        <div class="search" role="search">
+          <label class="sr-only" for="q">Search the course</label>
+          <input id="q" type="search" placeholder="Search… ( / )" autocomplete="off">
+          <ol id="q-results" class="q-results" hidden></ol>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+<section class="page-hero">
+  <div class="unit-hero-art" style="background-image:url('/assets/art/handouts.webp')" aria-hidden="true"></div>
+  <div class="hero-grid-lines" aria-hidden="true"></div>
+  <div class="wrap"><p class="eyebrow">Print</p><h1><svg class="gadget big" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M14 18V6h20v12"/><rect x="6" y="18" width="36" height="16" rx="3"/><path d="M14 28h20v14H14z"/><path class="acc" d="M18 33h12M18 37h8"/></svg><span>Handouts</span></h1><p class="lede">Sheets you use all year. Each one prints on one page.</p></div>
+</section>
+  <div class="wrap"><div class="drawers"><a class="drawer reveal" href="/handouts/ai-use-disclosure/"><span class="drawer-art" style="background-image:url('/assets/art/handouts.webp')" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M14 18V6h20v12"/><rect x="6" y="18" width="36" height="16" rx="3"/><path d="M14 28h20v14H14z"/><path class="acc" d="M18 33h12M18 37h8"/></svg><b>AI-use disclosure</b><span>Fill this in for any work where AI helped — or write I didn t use AI. Both are fine. Project: ______________________________ I used AI to ______________________</span></span></a><a class="drawer reveal" href="/handouts/portfolio-checklist/"><span class="drawer-art" style="background-image:url('/assets/art/handouts.webp')" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M14 18V6h20v12"/><rect x="6" y="18" width="36" height="16" rx="3"/><path d="M14 28h20v14H14z"/><path class="acc" d="M18 33h12M18 37h8"/></svg><b>Portfolio checklist</b><span>Check your portfolio at the end of every unit.</span></span></a><a class="drawer reveal" href="/handouts/tinker-log/"><span class="drawer-art" style="background-image:url('/assets/art/handouts.webp')" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M14 18V6h20v12"/><rect x="6" y="18" width="36" height="16" rx="3"/><path d="M14 28h20v14H14z"/><path class="acc" d="M18 33h12M18 37h8"/></svg><b>Tinker log</b><span>Use one row every time you try something. Engineers keep logs so they never solve the same problem twice. Date What I tried What happened What I ll try next Bes</span></span></a></div></div>
+  </main>
+  <footer class="foot">
+    <div class="divider divider-1" aria-hidden="true">
+  <svg viewBox="0 0 1200 70" preserveAspectRatio="xMidYMid meet">
+    <path class="trace" d="M0 35H470M730 35H1200"/>
+    <circle class="led" cx="60" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="1140" cy="35" r="4.5" style="--k:0"/><circle class="led" cx="102" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="1098" cy="35" r="4.5" style="--k:1"/><circle class="led" cx="144" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="1056" cy="35" r="4.5" style="--k:2"/><circle class="led" cx="186" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="1014" cy="35" r="4.5" style="--k:3"/><circle class="led" cx="228" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="972" cy="35" r="4.5" style="--k:4"/><circle class="led" cx="270" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="930" cy="35" r="4.5" style="--k:5"/><circle class="led" cx="312" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="888" cy="35" r="4.5" style="--k:6"/><circle class="led" cx="354" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="846" cy="35" r="4.5" style="--k:7"/><circle class="led" cx="396" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="804" cy="35" r="4.5" style="--k:8"/><circle class="led" cx="438" cy="35" r="4.5" style="--k:9"/><circle class="led" cx="762" cy="35" r="4.5" style="--k:9"/>
+    <g transform="translate(540 35)" data-spin="1"><g class="gear g1"><path d="M23.75 -3.44L29.91 -2.35L29.91 2.35L23.75 3.44L22.29 8.89L27.08 12.92L24.72 16.99L18.85 14.86L14.86 18.85L16.99 24.72L12.92 27.08L8.89 22.29L3.44 23.75L2.35 29.91L-2.35 29.91L-3.44 23.75L-8.89 22.29L-12.92 27.08L-16.99 24.72L-14.86 18.85L-18.85 14.86L-24.72 16.99L-27.08 12.92L-22.29 8.89L-23.75 3.44L-29.91 2.35L-29.91 -2.35L-23.75 -3.44L-22.29 -8.89L-27.08 -12.92L-24.72 -16.99L-18.85 -14.86L-14.86 -18.85L-16.99 -24.72L-12.92 -27.08L-8.89 -22.29L-3.44 -23.75L-2.35 -29.91L2.35 -29.91L3.44 -23.75L8.89 -22.29L12.92 -27.08L16.99 -24.72L14.86 -18.85L18.85 -14.86L24.72 -16.99L27.08 -12.92L22.29 -8.89Z"/><circle r="9.6" class="hub"/><circle r="3.0" class="axle"/></g></g>
+    <g transform="translate(600 23)" data-spin="-1.5"><g class="gear g2"><path d="M15.63 -3.43L19.86 -2.35L19.86 2.35L15.63 3.43L13.48 8.63L15.71 12.38L12.38 15.71L8.63 13.48L3.43 15.63L2.35 19.86L-2.35 19.86L-3.43 15.63L-8.63 13.48L-12.38 15.71L-15.71 12.38L-13.48 8.63L-15.63 3.43L-19.86 2.35L-19.86 -2.35L-15.63 -3.43L-13.48 -8.63L-15.71 -12.38L-12.38 -15.71L-8.63 -13.48L-3.43 -15.63L-2.35 -19.86L2.35 -19.86L3.43 -15.63L8.63 -13.48L12.38 -15.71L15.71 -12.38L13.48 -8.63Z"/><circle r="6.4" class="hub"/><circle r="2.0" class="axle"/></g></g>
+    <g transform="translate(655 44)" data-spin="2"><g class="gear g3"><path d="M10.74 -3.18L13.83 -2.19L13.83 2.19L10.74 3.18L8.12 7.71L8.81 10.88L5.02 13.07L2.61 10.89L-2.61 10.89L-5.02 13.07L-8.81 10.88L-8.12 7.71L-10.74 3.18L-13.83 2.19L-13.83 -2.19L-10.74 -3.18L-8.12 -7.71L-8.81 -10.88L-5.02 -13.07L-2.61 -10.89L2.61 -10.89L5.02 -13.07L8.81 -10.88L8.12 -7.71Z"/><circle r="4.5" class="hub"/><circle r="1.4" class="axle"/></g></g>
+  </svg></div>
+    <div class="foot-grid">
+      <div>
+        <p class="foot-title">ECS workshop</p>
+        <p>Part of the <a href="https://parallax-labs.org/ai-edu/">AI Education curriculum</a>. Source: <a href="https://github.com/parallax-labs-hq/ecs-course-repo">parallax-labs-hq/ecs-course-repo</a> · MIT License.</p>
+        <p class="muted"><a class="foot-px" href="https://parallax-labs.org/"><svg class="px-mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="px-g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472d0"/></linearGradient></defs><rect width="32" height="32" rx="7" fill="#0f1020"/><path d="M6 25 L16 8 L26 25" fill="none" stroke="url(#px-g2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="25" r="2.8" fill="#22d3ee"/><circle cx="26" cy="25" r="2.8" fill="#f472d0"/><circle cx="16" cy="8" r="2.8" fill="#a78bfa"/></svg> Parallax Labs</a> · an independent project.</p>
+      </div>
+      <div class="gear-jar" data-gear-jar>
+        <p class="foot-title">Sprocket's gear jar</p>
+        <p class="jar-row"><span class="jar-slot" data-slot="u1" title="Unit 1"></span><span class="jar-slot" data-slot="u2" title="Unit 2"></span><span class="jar-slot" data-slot="u3" title="Unit 3"></span><span class="jar-slot" data-slot="u4" title="Unit 4"></span><span class="jar-slot" data-slot="u5" title="Unit 5"></span><span class="jar-slot" data-slot="u6" title="Unit 6"></span></p>
+        <p class="muted small" data-jar-note>Sprocket, the workshop's wind-up gremlin, hid a loose gear on every unit page. Find all 6.</p>
+      </div>
+    </div>
+  </footer>
+  <dialog class="modal" id="sprocket-modal" aria-labelledby="sprocket-t">
+    <div class="modal-bar"><span>Workshop alert</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <div class="sprocket-face" aria-hidden="true"><svg class="gadget " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="12" y="14" width="24" height="18" rx="4"/><path d="M24 14V8"/><circle class="brass" cx="24" cy="7" r="2"/><circle class="acc" cx="19" cy="22" r="2.5"/><circle class="acc" cx="29" cy="22" r="2.5"/><path d="M19 28h10M8 20v8M40 20v8"/><circle cx="16" cy="38" r="4"/><circle cx="32" cy="38" r="4"/><path d="M20 38h8"/></svg></div>
+      <h3 id="sprocket-t">You fixed Sprocket!</h3>
+      <p>All 6 gears are back. Sprocket promises to stop hiding them. (Sprocket is lying.)</p>
+      <p class="actions"><button class="button" type="button" data-close>Wind it up</button><button class="button button-ghost" type="button" data-jar-reset>Hide them again</button></p>
+    </div>
+  </dialog>
+</body>
+</html>

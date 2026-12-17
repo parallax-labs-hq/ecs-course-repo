@@ -1,0 +1,23 @@
+{
+  "name": "Exploring Computer Science",
+  "short": "ECS",
+  "host": "https://ecs.parallax-labs.org",
+  "repo": "parallax-labs-hq/ecs-course-repo",
+  "curriculum": "https://parallax-labs.org/ai-edu/",
+  "eyebrow": "Grade 8 elective · Gullwing Middle School · Kestrel Bay",
+  "lede": "Six builds, one year, one portfolio. Take a computer apart, code a website, outsmart scammers, bend pixels with Python, teach a machine and race a robot.",
+  "start": [
+    { "heading": "Workshop rules", "file": "course-guide/workshop-rules.md" },
+    { "heading": "AI rules", "file": "course-guide/ai-in-this-course.md" }
+  ],
+  "calendar": "course-guide/calendar.md",
+  "tools": [
+    ["Google Sites", "https://sites.google.com/", "Where your portfolio lives. Sign in with your school account.", "Unit 1 and all year"],
+    ["CodeHS", "https://codehs.com/", "HTML, CSS and Python in your browser. Your teacher gives you a class code.", "Units 1 and 4"],
+    ["Spreadsheets and slides", "", "Your school's spreadsheet and slide apps, for PC builds and pitches.", "Unit 2"],
+    ["CyberPatriot", "https://www.uscyberpatriot.org/", "The national youth cyber defense competition, with a middle school division.", "Unit 3"],
+    ["RoboBlocky", "https://www.roboblocky.com/", "Block coding for Barobo robots.", "Unit 6"],
+    ["Barobo robots", "https://www.barobo.com/", "The robots we program for the CSTEM Challenge.", "Unit 6"],
+    ["UC Davis C-STEM Center", "https://c-stem.ucdavis.edu/", "Runs the C-STEM program behind the robotics challenge.", "Unit 6"]
+  ]
+}
