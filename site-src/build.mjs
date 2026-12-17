@@ -336,7 +336,7 @@ const unitCard = (u) => {
     ["/calendar/", "Calendar", "Which build happens when.", "calendar", "calendar"],
     ["/handouts/", "Handouts", "Tinker log, AI disclosure, portfolio checklist.", "handouts", "print"],
     ["/tools/", "Tools", "Google Sites, CodeHS, RoboBlocky and the rest.", "tools", "wrench"],
-  ].map(([href, t, text, pic, ico]) => `<a class="drawer reveal" href="${href}"><span class="drawer-art" style="background-image:url('${art(pic)}')" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span>${gadget(ico)}<b>${t}</b><span>${text}</span></span></a>`).join("");
+  ].map(([href, t, text, pic, ico]) => `<a class="drawer drawer-plain reveal" href="${href}"><span class="drawer-art" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span>${gadget(ico)}<b>${t}</b><span>${text}</span></span></a>`).join("");
 
   const body = `${hero}
   <div class="wrap">
@@ -362,7 +362,7 @@ const unitCard = (u) => {
         <pre class="code-peek" aria-live="polite"><code data-filter-code># pick a filter</code></pre>
       </div>
       <div class="peeper-stage">
-        <canvas width="640" height="360" data-peeper data-src="${art("unit-4")}" aria-label="A picture you can run filters on"></canvas>
+        <canvas width="640" height="360" data-peeper data-src="${art("calendar")}" aria-label="A picture you can run filters on"></canvas>
         <div class="loupe" data-loupe hidden><span class="swatch"></span><span data-rgb>R 0 · G 0 · B 0</span></div>
       </div>
     </section>
@@ -524,7 +524,7 @@ const pageHead = (eyebrow, title, lede, pic, ico) => `<section class="page-hero"
     });
   }
   const body = `${pageHead("Print", "Handouts", "Sheets you use all year. Each one prints on one page.", art("handouts"), "print")}
-  <div class="wrap"><div class="drawers">${handouts.map((h) => `<a class="drawer reveal" href="${h.url}"><span class="drawer-art" style="background-image:url('${art("handouts")}')" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span>${gadget("print")}<b>${esc(h.title)}</b><span>${esc(h.intro)}</span></span></a>`).join("")}</div></div>`;
+  <div class="wrap"><div class="drawers">${handouts.map((h) => `<a class="drawer drawer-plain reveal" href="${h.url}"><span class="drawer-art" aria-hidden="true"></span><span class="drawer-front"><span class="handle" aria-hidden="true"></span>${gadget("print")}<b>${esc(h.title)}</b><span>${esc(h.intro)}</span></span></a>`).join("")}</div></div>`;
   page({ url: "/handouts/", title: "Handouts", body });
 }
 

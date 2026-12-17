@@ -405,3 +405,5 @@ body.blueprint .hero::before, body.blueprint .unit-hero::before, body.blueprint 
 }
 .panel-soft h2:first-child, .prose > h2:first-child { margin-top: 0; }
 .panel-soft h2 { font-size: 1.4rem; }
+/* Drawers without art: a lit circuit tray behind the front (no picture repeats on a page) */
+.drawer-plain .drawer-art { background: #070814; background-image: radial-gradient(circle, var(--cyan) 2px, transparent 3px), linear-gradient(90deg, transparent 49%, rgba(34,211,238,.35) 50%, transparent 51%), radial-gradient(circle at 70% 40%, rgba(244,114,208,.35), transparent 50%); background-size: 28px 28px, 28px 28px, auto; }
