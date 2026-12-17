@@ -136,7 +136,7 @@ for (const u of units) {
   u.title = d.data.title || d.title.replace(/^Unit \d+ · /, "");
   u.missions = (d.data.missions || []).map(([name, what]) => ({ name, what }));
   u.span = monthSpan(u.months);
-  u.color = mixHex("#22d3ee", "#f472d0", units.length > 1 ? u.i / (units.length - 1) : 0);
+  u.color = mixHex("#00d4f0", "#ff2bd6", units.length > 1 ? u.i / (units.length - 1) : 0);
 }
 
 // ---------- vector parts ----------

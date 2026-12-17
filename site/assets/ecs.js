@@ -158,7 +158,7 @@
       const s = document.createElement("span");
       const a = Math.random() * Math.PI * 2, d = 60 + Math.random() * 120;
       Object.assign(s.style, { position: "fixed", left: `${r.left + r.width / 2}px`, top: `${r.top + r.height / 2}px`, width: "7px", height: "7px", borderRadius: "50%", zIndex: 80, pointerEvents: "none",
-        background: ["#22d3ee", "#a78bfa", "#f472d0", "#f6d28a"][k % 4], boxShadow: "0 0 8px currentColor", transition: "transform .9s cubic-bezier(.1,.8,.3,1), opacity .9s" });
+        background: ["#00d4f0", "#9d4dff", "#ff2bd6", "#f6d28a"][k % 4], boxShadow: "0 0 8px currentColor", transition: "transform .9s cubic-bezier(.1,.8,.3,1), opacity .9s" });
       document.body.append(s);
       requestAnimationFrame(() => { s.style.transform = `translate(${Math.cos(a) * d}px, ${Math.sin(a) * d}px)`; s.style.opacity = "0"; });
       setTimeout(() => s.remove(), 1000);
@@ -300,22 +300,4 @@
     pos = e.key === seq[pos] ? pos + 1 : e.key === seq[0] ? 1 : 0;
     if (pos === seq.length) { pos = 0; turbo = turbo > 1 ? 1 : 12; sparks($(".wordmark")); }
   });
-})();
-
-// ---------- TEMPORARY gradient trials (parallax 2026-12-17): saturation test ----------
-// Line 1 = current brand stops; line 2 = proposed saturated stops. Remove once one is picked.
-(function () {
-  var top = document.querySelector(".top");
-  if (!top) return;
-  var TRIALS = [
-    ["#22d3ee 0%", "#a78bfa 55%", "#f472d0 100%"],
-    ["#00d4f0 0%", "#9d4dff 55%", "#ff2bd6 100%"]
-  ];
-  var box = document.createElement("div");
-  box.className = "grad-trials";
-  box.innerHTML = TRIALS.map(function (s, i) {
-    var g = "linear-gradient(90deg, " + s.join(", ") + ")";
-    return '<div class="grad-trial"><span class="n">' + (i + 1) + (i === 0 ? " (site now)" : " (saturated)") + '</span><span class="bar" style="background:' + g + '"></span><span class="hex">' + s.join(" &rarr; ") + "</span></div>";
-  }).join("");
-  top.parentNode.insertBefore(box, top.nextSibling);
 })();
