@@ -1,15 +1,15 @@
-# Exploring Computer Science (ECS)
+# Exploring CS (ECS)
 
-The student-facing home of **Exploring Computer Science**, the grade 8 computer science elective in the Parallax Labs pathway. Every unit is one build that ends up on your portfolio website.
+The student-facing home of **Exploring CS**, the grade 8 computer science elective in the Parallax Labs pathway. Every unit is one build that ends up on your portfolio website.
 
 | | |
 |---|---|
-| **Course** | Exploring Computer Science (ECS), grade 8 elective |
+| **Course** | Exploring CS (ECS), grade 8 elective |
 | **Grade band** | Middle school, grade 8 |
 | **Length** | One school year, two 18-week semesters, about 180 class days |
 | **Approach** | Project-based: six builds, one portfolio that grows all year |
 | **Tools** | Google Sites, CodeHS (HTML, CSS and Python), spreadsheets and slides, Barobo robots with RoboBlocky, a no-account model trainer |
-| **Leads to** | AP Computer Science Principles, then AP Networking and AP Cybersecurity in high school |
+| **Leads to** | AP CS Principles, then AP Networking and AP Cybersecurity in high school |
 
 Student site: [ecs.parallax-labs.org](https://ecs.parallax-labs.org) (built from `site-src/`, published from `site/`).
 

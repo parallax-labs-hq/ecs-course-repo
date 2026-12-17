@@ -1,7 +1,7 @@
 {
   "name": "ecs-site",
   "version": "1.0.0",
-  "description": "Builds the Exploring Computer Science student site (ecs.parallax-labs.org) from this repo's Markdown",
+  "description": "Builds the Exploring CS student site (ecs.parallax-labs.org) from this repo's Markdown",
   "scripts": {
     "build": "node build.mjs"
   },
