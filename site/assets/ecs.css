@@ -13,7 +13,8 @@
   --line: rgba(160, 170, 255, .14); --text: #e9ebfa; --muted: #9ea4c9;
   --cyan: #22d3ee; --purple: #a78bfa; --pink: #f472d0;
   --brass: #d8a24a; --brass-hi: #f6d28a; --brass-lo: #7a5420;
-  --grad: linear-gradient(90deg, var(--cyan), var(--purple) 55%, var(--pink));
+  /* official ECS gradient (parallax 2026-12-17): #22d3ee (0%) -> #a78bfa (55%) -> #f472d0 (100%) */
+  --grad: linear-gradient(90deg, var(--cyan) 0%, var(--purple) 55%, var(--pink) 100%);
   --unit: var(--cyan);
   --display: "Bungee", "Chakra Petch", system-ui, sans-serif;
   --label: "Chakra Petch", system-ui, sans-serif;
@@ -413,10 +414,3 @@ body.blueprint .hero::before, body.blueprint .unit-hero::before, body.blueprint 
 .top-tools { min-width: 0; flex: 0 1 auto; }
 .search { min-width: 9rem; flex: 0 1 auto; }
 .search input { max-width: 100%; }
-
-/* TEMPORARY gradient trials (remove once a gradient is picked) */
-.grad-trials { padding: 2rem 1.5rem; display: grid; gap: 2rem; background: #08080f; border-bottom: 1px solid var(--line); }
-.grad-trial { display: grid; grid-template-columns: 11rem 1fr 26rem; align-items: center; gap: 1rem; font: 600 .78rem var(--mono); color: #c9c9d6; }
-.grad-trial .bar { height: 3px; border-radius: 2px; }
-.grad-trial .hex { opacity: .7; font-weight: 400; }
-@media (max-width: 800px) { .grad-trial { grid-template-columns: 1fr; gap: .4rem; } }
