@@ -420,3 +420,7 @@ body.blueprint .hero::before, body.blueprint .unit-hero::before, body.blueprint 
 .ht-img { display: block; width: min(100%, 760px); height: auto; margin-left: -1.2%; filter: drop-shadow(0 10px 30px rgba(0,0,0,.45)); transition: filter .6s; }
 .hero[data-power="off"] .ht-img { filter: grayscale(1) brightness(.6); }
 @media (max-width: 420px) { .top-tools { display: none; } .top-inner { gap: .8rem; } }
+
+/* Rubrics (2026-12-18): when the scoring panel holds a rubric table, both panels stack full width. */
+.two-col:has(table) { grid-template-columns: 1fr; }
+.prose table th, .prose table td { vertical-align: top; }

@@ -38,6 +38,17 @@ Then you teach it. Your project is a cyber safety guide for a fourth grader at *
 - The cyber safety guide page (accurate, kind, written for a fourth grader)
 - The lockdown checklist, completed and checked
 
+### Rubric
+
+Each row is scored from 4 (Exemplary) to 1 (Beginning). A 3 is a complete, correct project; a 4 adds a choice you made on purpose and can explain.
+
+| Criterion | 4 Exemplary | 3 Proficient | 2 Developing | 1 Beginning |
+|---|---|---|---|---|
+| Guide accuracy | Every tip correct, and each says why it works | Every tip correct | One wrong or confusing tip | Several wrong tips |
+| Written for a fourth grader | Short sentences, a friendly example, a picture or comic with credit, a "what to do" for a grown-up | Short, clear and kind | Too long or uses grown-up words without explaining | Not aimed at a child |
+| Topics covered | Passwords, two-step sign-in, phishing, privacy, telling a trusted adult, plus one you chose | The first five | Three or four | One or two |
+| Lockdown checklist | Every item done, checked by a partner, with a note on one thing you found | Every item done and checked | Most items | Few items |
+
 ## Teacher notes
 
 Practice computers only; students never change settings on school or district machines.

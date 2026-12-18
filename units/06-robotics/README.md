@@ -37,6 +37,17 @@ The year ends with motors. Your team programs a Barobo robot in RoboBlocky — a
 - The challenge run (completes the course; time is a bonus, not the grade)
 - The robot logbook: what you tried, what broke and how you fixed it
 
+### Rubric
+
+Each row is scored from 4 (Exemplary) to 1 (Beginning). A 3 is a complete, correct project; a 4 adds a choice you made on purpose and can explain.
+
+| Criterion | 4 Exemplary | 3 Proficient | 2 Developing | 1 Beginning |
+|---|---|---|---|---|
+| Completes the course | Every mark, no touches, repeatable 3 runs in a row | Every mark in one official run | Finishes with one missed mark or a hand assist | Doesn't finish |
+| Program | Uses a sensor, a repeat or a reusable piece, and your team can explain every block | Correct sequence of moves and turns; team explains it | Works only after trial-and-error you can't explain | Copied or doesn't run |
+| Logbook | A row every session: measured numbers, what broke, what changed, why | Most sessions, with what changed | A few vague rows | Empty or written at the end |
+| Teamwork | Everyone drove, coded and measured; roles rotate | Roles rotate | One person did most of it | No shared work |
+
 ## Teacher notes
 
 Instructor resources (sign-in only): rubrics, answer keys and sample work for every mission in this unit are at https://instructor.parallax-labs.org/ecs/#unit-6

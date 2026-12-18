@@ -40,6 +40,18 @@ Build 3 has a real-feeling client. **Juno Park**, the graphic designer at **The 
 - The build spreadsheet (formulas, a chart, a reason for every part)
 - The Build 3 pitch, including a disclosure slide
 
+### Rubric
+
+Each row is scored from 4 (Exemplary) to 1 (Beginning). A 3 is a complete, correct project; a 4 adds a choice you made on purpose and can explain.
+
+| Criterion | 4 Exemplary | 3 Proficient | 2 Developing | 1 Beginning |
+|---|---|---|---|---|
+| Parts | Every build complete and compatible; you caught a compatibility problem on your own | Every build complete; parts work together | One build missing a part, or one part that doesn't fit | Builds unfinished |
+| Spreadsheet formulas | SUM, budget left, a check (IF) and one formula you figured out yourself | SUM and budget left as formulas, no typed totals | Totals typed in by hand | No spreadsheet math |
+| Reasons | Every part has a reason tied to the client's needs | Every part has a reason | Some reasons missing or "because it's good" | No reasons |
+| Chart and trend line | Chart, trend line, a prediction and how sure you are (R squared or in words) | Chart, trend line and a prediction | Chart only | No chart |
+| Pitch | Clear, tied to Juno's needs, handles a question, disclosure slide | Covers the build, the cost and the disclosure slide | Missing the disclosure slide or the cost | Unfinished |
+
 ## Teacher notes
 
 Teardown safety: unplugged machines only, anti-static straps, no power supplies opened.

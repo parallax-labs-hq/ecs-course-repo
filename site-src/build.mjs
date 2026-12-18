@@ -515,12 +515,15 @@ const pageHead = (eyebrow, title, lede, pic, ico) => `<section class="page-hero"
   for (const h of handouts) {
     const d = doc(h.file);
     h.title = d.title;
-    h.intro = plain(md(sections(d.md)[0].lines.join("\n"), h.file)).slice(0, 160);
+    // Intro = the first paragraph only; the rest (the sheet itself) stays in the body.
+    // (Before 2026-12-18 the whole pre-## part was cut, which left one-section sheets blank.)
+    const first = d.md.trim().split(/\n\s*\n/)[0];
+    h.intro = plain(md(first, h.file)).slice(0, 160);
     page({
       url: h.url, title: d.title, lede: h.intro,
       body: `${pageHead(`<a href="/handouts/">Handouts</a>`, d.title, esc(h.intro), art("handouts"), "print")}
       <div class="wrap narrow"><p class="no-print"><button class="button" type="button" data-print>Print this handout</button></p>
-      <article class="prose handout paper" data-ticks="${h.url}">${md(d.md.replace(sections(d.md)[0].lines.join("\n"), ""), h.file)}</article></div>`,
+      <article class="prose handout paper" data-ticks="${h.url}">${md(d.md.trim().slice(first.length), h.file)}</article></div>`,
     });
   }
   const body = `${pageHead("Print", "Handouts", "Sheets you use all year. Each one prints on one page.", art("handouts"), "print")}

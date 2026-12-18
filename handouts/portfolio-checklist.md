@@ -23,3 +23,14 @@ Check your portfolio at the end of every unit.
 - [ ] Unit 4: screenshots of my filter app
 - [ ] Unit 5: my model card
 - [ ] Unit 6: my robot run and logbook
+
+## Rubric
+
+Scored from 4 (Exemplary) to 1 (Beginning).
+
+| Level | What it looks like |
+|---|---|
+| 4 | Every box checked, each project section has a sentence on what you learned, and the site has a design choice you can explain (a color scheme, a layout, a custom navigation order) |
+| 3 | Every box checked for the units so far |
+| 2 | One or two boxes missed (a broken link, a missing credit, a missing section) |
+| 1 | Pages missing, or personal information on the site (fix this first, before any score) |

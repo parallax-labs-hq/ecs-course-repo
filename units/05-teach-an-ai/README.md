@@ -39,6 +39,18 @@ This whole unit is about AI, and every part of it has a no-AI path: the full pro
 - The model card
 - The team presentation, with an AI-use disclosure
 
+### Rubric
+
+Each row is scored from 4 (Exemplary) to 1 (Beginning). A 3 is a complete, correct project; a 4 adds a choice you made on purpose and can explain.
+
+| Criterion | 4 Exemplary | 3 Proficient | 2 Developing | 1 Beginning |
+|---|---|---|---|---|
+| Training data | 3 classes, 20+ examples each, varied (angles, lighting, crumpled and flat), no faces or voices, a held-back test set | 3 classes, 15+ each, plus a separate test set | Too few or all alike; tested on training examples | Not collected |
+| Accuracy table | Before and after, per class, with the math shown and one sentence on why it changed | Before and after with correct accuracy | Numbers without the math, or only one round | Missing |
+| Fix it | Names the specific error pattern, adds targeted examples, shows the change | Adds examples and retrains | Retrains with no plan | Not done |
+| Model card | All six parts (name, what it's for, how it was trained, how well it works, what it gets wrong, never use it for), honest about limits, a "never use it for" line that shows real thought | All six parts | Missing two or more parts | Missing |
+| Verdict and presentation | A clear yes/no/not yet, backed by your numbers, a benefit and a harm, a plan for mistakes, disclosure | A clear answer with a reason from your data and a disclosure | An answer with no evidence | No answer |
+
 ## Teacher notes
 
 Instructor resources (sign-in only): rubrics, answer keys and sample work for every mission in this unit are at https://instructor.parallax-labs.org/ecs/#unit-5

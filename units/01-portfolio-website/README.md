@@ -40,6 +40,19 @@ First you take a web page apart. In CodeHS you write HTML and CSS by hand so you
 - A portfolio checklist (all pages, working links, credits, the AI page)
 - A short walkthrough: show a classmate your site and explain one HTML tag and one CSS rule you used
 
+### Rubric
+
+Each row is scored from 4 (Exemplary) to 1 (Beginning). A 3 is a complete, correct project; a 4 adds a choice you made on purpose and can explain.
+
+| Criterion | 4 Exemplary | 3 Proficient | 2 Developing | 1 Beginning |
+|---|---|---|---|---|
+| Pages | About, Projects, How I use AI, plus a page or section you chose | All three pages | Two pages | One page |
+| Navigation | Works from every page, in a sensible order, tested on a classmate's screen | Works from every page | Broken from one page | Missing or mostly broken |
+| Image credits | Every image credited with source and a note on how you checked it | Every image credited | Some credits missing | No credits |
+| Hand-coded page | Headings, paragraphs, a link, an image, a list and CSS you changed on purpose | Headings, paragraphs, a link, an image, styled with CSS | Missing one required tag or no CSS | Doesn't load or is copied |
+| Walkthrough | Explains one tag and one CSS rule correctly and why you chose them | Explains one tag and one CSS rule correctly | Explains one of the two | Can't explain either |
+| Privacy | First name only, no faces, no school address | Same | One slip, fixed when pointed out | Not fixed |
+
 ## Teacher notes
 
 Setup guides for Google Sites and CodeHS come with the teacher guide for this unit.
