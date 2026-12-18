@@ -415,9 +415,9 @@ body.blueprint .hero::before, body.blueprint .unit-hero::before, body.blueprint 
 .search { min-width: 9rem; flex: 0 1 auto; }
 .search input { max-width: 100%; }
 
-/* title art (Gemini binary-inlay title, 2026-12-17) */
+/* title art (Midjourney chrome gadget title, 2026-12-18; hero framed like AP NET) */
 .wm-title { display: block; height: 36px; width: auto; flex-shrink: 0; }
-.ht-img { display: block; width: min(100%, 760px); height: auto; margin-left: -1.2%; filter: drop-shadow(0 10px 30px rgba(0,0,0,.45)); transition: filter .6s; }
+.ht-img { display: block; width: min(100%, 880px); height: auto; margin-left: -1.2%; filter: drop-shadow(0 10px 30px rgba(0,0,0,.45)); transition: filter .6s; }
 .hero[data-power="off"] .ht-img { filter: grayscale(1) brightness(.6); }
 @media (max-width: 420px) { .top-tools { display: none; } .top-inner { gap: .8rem; } }
 
