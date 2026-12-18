@@ -41,3 +41,5 @@ Then you teach it. Your project is a cyber safety guide for a fourth grader at *
 ## Teacher notes
 
 Practice computers only; students never change settings on school or district machines.
+
+Instructor resources (sign-in only): rubrics, answer keys and sample work for every mission in this unit are at https://instructor.parallax-labs.org/ecs/#unit-3

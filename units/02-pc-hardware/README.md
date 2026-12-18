@@ -43,3 +43,5 @@ Build 3 has a real-feeling client. **Juno Park**, the graphic designer at **The 
 ## Teacher notes
 
 Teardown safety: unplugged machines only, anti-static straps, no power supplies opened.
+
+Instructor resources (sign-in only): rubrics, answer keys and sample work for every mission in this unit are at https://instructor.parallax-labs.org/ecs/#unit-2

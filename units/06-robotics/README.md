@@ -36,3 +36,7 @@ The year ends with motors. Your team programs a Barobo robot in RoboBlocky — a
 
 - The challenge run (completes the course; time is a bonus, not the grade)
 - The robot logbook: what you tried, what broke and how you fixed it
+
+## Teacher notes
+
+Instructor resources (sign-in only): rubrics, answer keys and sample work for every mission in this unit are at https://instructor.parallax-labs.org/ecs/#unit-6

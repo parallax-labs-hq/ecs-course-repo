@@ -39,3 +39,7 @@ You learn Python step by step in CodeHS, then build an **image filter app**: gra
 
 - The filter app (runs, three filters, your own filter explained in comments)
 - A bug hunt: the bugs you found in AI-written code and how you fixed them
+
+## Teacher notes
+
+Instructor resources (sign-in only): rubrics, answer keys and sample work for every mission in this unit are at https://instructor.parallax-labs.org/ecs/#unit-4

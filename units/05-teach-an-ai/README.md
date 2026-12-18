@@ -38,3 +38,7 @@ This whole unit is about AI, and every part of it has a no-AI path: the full pro
 - The accuracy table, before and after retraining
 - The model card
 - The team presentation, with an AI-use disclosure
+
+## Teacher notes
+
+Instructor resources (sign-in only): rubrics, answer keys and sample work for every mission in this unit are at https://instructor.parallax-labs.org/ecs/#unit-5

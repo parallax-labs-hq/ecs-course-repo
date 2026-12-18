@@ -43,3 +43,5 @@ First you take a web page apart. In CodeHS you write HTML and CSS by hand so you
 ## Teacher notes
 
 Setup guides for Google Sites and CodeHS come with the teacher guide for this unit.
+
+Instructor resources (sign-in only): rubrics, answer keys and sample work for every mission in this unit are at https://instructor.parallax-labs.org/ecs/#unit-1
